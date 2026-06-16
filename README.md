@@ -16,7 +16,6 @@ The system combines FPGA-based digital logic with embedded software to provide a
 - Duration: 6 Months
 - Domain: Embedded Systems and FPGA Design
 - Platform: PYNQ-Z2 (Zynq-7000 SoC)
-- Team Size: 4
 - Role: Hardware and Software Developer
 
 ---
