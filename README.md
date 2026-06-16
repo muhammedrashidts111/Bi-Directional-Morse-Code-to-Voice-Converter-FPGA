@@ -115,15 +115,11 @@ Bi-Directional-Morse-Code-to-Voice-Converter-FPGA
 │   └── voice_morse_ps.py
 │
 ├── hardware
-│   ├── voice_morse_pl_top.v
-│   ├── pynq_z2.xdc
-│   ├── morse_voice.bit
-│   └── morse_voice.hwh
-│
-└── images
-    ├── block_diagram.png
-    ├── hardware_setup.png
-    └── results.png
+    ├── voice_morse_pl_top.v
+    ├── pynq_z2.xdc
+    ├── morse_voice.bit
+    └── morse_voice.hwh
+
 ```
 
 ---
