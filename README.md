@@ -42,26 +42,6 @@ Speech captured through a USB microphone is processed using the Vosk offline Spe
 
 ---
 
-## System Architecture
-
-### Block Diagram
-
-![Block Diagram](images/block_diagram.png)
-
----
-
-## Hardware Setup
-
-![Hardware Setup](images/hardware_setup.png)
-
----
-
-## Results
-
-![Results](images/results.png)
-
----
-
 ## Technologies Used
 
 ### Hardware
